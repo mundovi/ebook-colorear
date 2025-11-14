@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Ebook para Colorear - Despierta la Creatividad</title>
+  <meta name="description" content="Ebook imprimible de dibujos para niños (3-9 años). Más de 50 páginas para colorear, imprimibles y divertidas." />
+  <style>
+    :root{
+      --bg:#fff8f2;
+      --primary:#ff6b6b; /* rosa fuerte */
+      --accent:#ffd166;  /* amarillo cálido */
+      --mint:#6ee7b7;    /* mint suave */
+      --blue:#7cc8ff;    /* azul claro */
+      --text:#333;
+      --card:#ffffff;
+      --radius:14px;
+      --shadow: 0 8px 20px rgba(20,20,40,0.08);
+      font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:linear-gradient(180deg,var(--bg),#fff);color:var(--text);}
+    .container{max-width:1100px;margin:0 auto;padding:28px}
+
+    /* HERO */
+    .hero{display:flex;gap:24px;align-items:center;padding:28px 18px}
+    .hero-left{flex:1}
+    .eyebrow{display:inline-block;background:linear-gradient(90deg,var(--accent),var(--mint));padding:6px 10px;border-radius:999px;font-weight:600;color:#3b2b2b}
+    h1{font-size:36px;margin:12px 0 8px;line-height:1.05}
+    p.lead{font-size:16px;margin:0 0 18px;opacity:.95}
+    .cta-row{display:flex;gap:12px;flex-wrap:wrap}
+    .btn{background:var(--primary);color:white;padding:12px 18px;border-radius:12px;border:none;font-weight:700;cursor:pointer;box-shadow:var(--shadow)}
+    .btn.secondary{background:transparent;color:var(--primary);border:2px solid rgba(255,107,107,.12)}
+
+    .hero-right{width:360px}
+    .mockup{background:linear-gradient(180deg,#fff,#fff);border-radius:18px;padding:18px;box-shadow:var(--shadow)}
+    .mockup img{width:100%;display:block;border-radius:10px}
+
+    /* GRID */
+    .grid{display:grid;grid-template-columns:1fr 420px;gap:28px;padding:18px}
+
+    /* benefits */
+    .card{background:var(--card);border-radius:var(--radius);padding:18px;box-shadow:var(--shadow)}
+    .benefits{display:flex;flex-direction:column;gap:12px}
+    .benefit{display:flex;gap:12px;align-items:flex-start}
+    .icon{width:48px;height:48px;border-radius:10px;display:flex;align-items:center;justify-content:center;font-weight:800}
+
+    /* preview carousel simple */
+    .preview{display:flex;flex-direction:column;gap:10px}
+    .preview-row{display:flex;gap:10px}
+    .preview img{width:100px;height:140px;object-fit:cover;border-radius:10px;border:4px solid rgba(255,255,255,.9);box-shadow:0 6px 18px rgba(30,30,60,.08)}
+
+    /* features list */
+    ul.features{padding-left:18px;margin:6px 0}
+
+    /* testimonials */
+    .testimonials{display:flex;flex-direction:column;gap:12px}
+    .testimonial{background:linear-gradient(180deg,#ffffff,#fff7f8);padding:12px;border-radius:12px}
+
+    /* email form */
+    .email-form{display:flex;gap:8px;align-items:center}
+    .email-form input{flex:1;padding:12px;border-radius:10px;border:2px dashed rgba(0,0,0,.06)}
+
+    footer{margin-top:28px;padding:28px 18px;text-align:center;font-size:14px;color:rgba(0,0,0,.6)}
+
+    @media(max-width:900px){
+      .hero{flex-direction:column;text-align:center}
+      .grid{grid-template-columns:1fr}
+      .hero-right{width:100%}
+      h1{font-size:28px}
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <!-- HERO -->
+    <header class="hero">
+      <div class="hero-left">
+        <span class="eyebrow">Ebook imprimible · 3‑9 años</span>
+        <h1>¡Colorea, imagina y aprende! <br><small style="font-size:18px;opacity:.8">Más de 50 dibujos listos para imprimir</small></h1>
+        <p class="lead">Actividades creativas para niños de 3 a 9 años: hojas fáciles de pintar, diseños divertidos y listos para imprimir en casa. Perfecto para tardes, viajes y aulas.</p>
+        <div class="cta-row">
+          <button class="btn" onclick="location.href='#download'">Descargar gratis</button>
+          <button class="btn secondary" onclick="location.href='#premium'">Ver versión premium</button>
+        </div>
+        <div style="margin-top:16px;display:flex;gap:10px;align-items:center">
+          <img src="https://via.placeholder.com/48x48.png?text=⭐" alt="rating" style="width:44px;height:44px;border-radius:10px;object-fit:cover">
+          <div style="font-size:14px">Más de <strong>1,200</strong> familias ya lo usan • <strong>4.8/5</strong></div>
+        </div>
+      </div>
+      <div class="hero-right">
+        <div class="mockup">
+          <!-- Reemplaza con tu mockup real -->
+          <img src="https://via.placeholder.com/360x480.png?text=Mockup+Ebook" alt="mockup ebook">
+        </div>
+      </div>
+    </header>
+
+    <!-- GRID: main + sidebar -->
+    <section class="grid">
+      <main>
+        <!-- Benefits -->
+        <div class="card">
+          <h3>¿Por qué este ebook?</h3>
+          <div class="benefits">
+            <div class="benefit"><div class="icon" style="background:linear-gradient(180deg,var(--blue),var(--mint))">✏️</div><div><strong>Estimula la creatividad</strong><div style="opacity:.8">Dibujos pensados para inspirar historias y juegos.</div></div></div>
+            <div class="benefit"><div class="icon" style="background:linear-gradient(180deg,var(--accent),var(--primary))">🧠</div><div><strong>Mejora la concentración</strong><div style="opacity:.8">Actividades que ayudan a desarrollar atención y paciencia.</div></div></div>
+            <div class="benefit"><div class="icon" style="background:linear-gradient(180deg,var(--mint),var(--blue))">✂️</div><div><strong>Imprimible y fácil</strong><div style="opacity:.8">Formato PDF A4 listo para imprimir en casa o en la escuela.</div></div></div>
+          </div>
+        </div>
+
+        <!-- Preview -->
+        <div style="height:18px"></div>
+        <div class="card preview">
+          <h3>Adelanto del ebook</h3>
+          <p style="margin:0 0 8px;opacity:.9">Mira algunas páginas reales — perfectas para lápices, crayones y acuarelas suaves.</p>
+          <div class="preview-row">
+            <img src="https://via.placeholder.com/200x280.png?text=Dibujo+1" alt="preview1">
+            <img src="https://via.placeholder.com/200x280.png?text=Dibujo+2" alt="preview2">
+            <img src="https://via.placeholder.com/200x280.png?text=Dibujo+3" alt="preview3">
+            <img src="https://via.placeholder.com/200x280.png?text=Dibujo+4" alt="preview4">
+          </div>
+          <small style="opacity:.7">Tip: imprime en papel grueso para mejores resultados.</small>
+        </div>
+
+        <!-- Features + Bonus -->
+        <div style="height:18px"></div>
+        <div class="card">
+          <h3>Qué incluye</h3>
+          <ul class="features">
+            <li>• 52 páginas para colorear (temas: animales, escenas, vehículos, fantasía)</li>
+            <li>• 2 niveles de complejidad: fácil y medio</li>
+            <li>• Formato PDF A4 (imprimible)</li>
+            <li>• Sugerencias de actividades y una mini guía para padres</li>
+            <li>• Bonus: 8 stickers imprimibles y 5 páginas exclusivas en la versión premium</li>
+          </ul>
+        </div>
+
+        <!-- Testimonials -->
+        <div style="height:18px"></div>
+        <div class="card testimonials">
+          <h3>Lo que dicen los padres</h3>
+          <div class="testimonial">"Mi hijo pasa horas coloreando y creando historias. ¡Recomendado!" — Valeria, mamá</div>
+          <div class="testimonial">"Perfecto para la clase. Fácil de imprimir y usar con los pequeños." — Andrés, profesor</div>
+        </div>
+
+        <!-- CTA big -->
+        <div style="height:18px"></div>
+        <div class="card" id="download">
+          <h3>Descarga la versión gratuita</h3>
+          <p style="margin:0 0 12px;opacity:.9">Obtén 12 páginas gratis para probar. Si te gusta, puedes actualizar a la versión premium con 40 páginas extra.</p>
+          <div style="display:flex;gap:10px;align-items:center;flex-wrap:wrap">
+            <form class="email-form" onsubmit="event.preventDefault();alert('Gracias! En un sitio real enviarías el PDF por email.');">
+              <input type="email" placeholder="Tu mejor email" required>
+              <button class="btn">Enviar mi ebook</button>
+            </form>
+            <button class="btn secondary" onclick="location.href='#premium'">Ver versión premium</button>
+          </div>
+        </div>
+
+        <!-- Premium info -->
+        <div style="height:18px"></div>
+        <div class="card" id="premium">
+          <h3>Versión premium (opcional)</h3>
+          <p style="margin:0 0 12px;opacity:.9">La versión premium incluye 40 páginas extra, stickers imprimibles, y una guía de actividades por edad.</p>
+          <div style="display:flex;gap:12px;flex-wrap:wrap">
+            <button class="btn" onclick="alert('En una tienda real redirigirías al checkout.')">Comprar premium — $7.99</button>
+            <button class="btn secondary" onclick="location.href='#download'">Seguir con la gratuita</button>
+          </div>
+        </div>
+
+      </main>
+
+      <!-- SIDEBAR -->
+      <aside>
+        <div class="card">
+          <h4>Es ideal para</h4>
+          <ul style="margin:6px 0 0;padding-left:18px;opacity:.95">
+            <li>• Niños 3–9 años</li>
+            <li>• Padres creativos</li>
+            <li>• Profesoras de preescolar</li>
+            <li>• Actividades en casa y viajes</li>
+          </ul>
+        </div>
+
+        <div style="height:14px"></div>
+        <div class="card">
+          <h4>Garantía</h4>
+          <p style="margin:6px 0 0;opacity:.9">Satisfacción 7 días o te devolvemos el dinero en la compra premium.</p>
+        </div>
+
+        <div style="height:14px"></div>
+        <div class="card">
+          <h4>Recursos para padres</h4>
+          <p style="margin:6px 0 0;opacity:.9">Mini guía: cómo usar el ebook para potenciar motricidad y lenguaje (incluida).</p>
+        </div>
+      </aside>
+    </section>
+
+    <footer>
+      © 2025 Ebook Colorea • Hecho con amor para niñ@s • <a href="#" style="color:var(--primary);text-decoration:none">Política de Privacidad</a>
+    </footer>
+  </div>
+</body>
+</html>
